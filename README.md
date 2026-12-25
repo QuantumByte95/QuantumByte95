@@ -1,16 +1,36 @@
-## Hi there 👋
+# Greetings, I'm QuantumByte95
 
-<!--
-**QuantumByte95/QuantumByte95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Experimenting with local LLMs
 
-Here are some ideas to get you started:
+I'm a security researcher. Writing software, learning in public. Writing from Wuhan China.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🔭 Currently building a browser extension
+- 🌱 Learning Bulgarian and Hungarian
+- 📍 Based in Wuhan China
+- ⚡ Loves game dev and gaming
+
+## Away from the keyboard
+
+- Big on music
+- A firm believer in good documentation
+
+## Curious about
+
+- type systems
+- CSS
+
+## Tech I use
+
+- Rust
+- Go
+- Dart
+- JavaScript
+- Ruby
+
+## Spoken languages
+
+- Speaks Spanish, Japanese & a bit of Bulgarian
+
+_Thanks for reading — feel free to look around._
